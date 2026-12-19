@@ -1,0 +1,65 @@
+{
+  "target": "https://localhost:8445/",
+  "time": "2026-12-18T08:37:26.287135+00:00",
+  "score": 95.0,
+  "grade": "C",
+  "cap_note": "grade capped at C: weak cipher suites accepted",
+  "findings": [
+    {
+      "name": "TLS protocol versions",
+      "max": 20,
+      "score": 15,
+      "status": "partial",
+      "detail": "TLS 1.3 supported, no legacy versions; weak cipher suites accepted: AECDH-AES128-SHA, AECDH-AES256-SHA, AECDH-NULL-SHA ... (7 total)",
+      "fix": "Disable TLS 1.0/1.1, enable TLS 1.2/1.3 and remove NULL, anonymous, export, RC4 and 3DES cipher suites (see Mozilla Server Side TLS)."
+    },
+    {
+      "name": "Certificate",
+      "max": 20,
+      "score": 20,
+      "status": "pass",
+      "detail": "trusted, issued by WebCheck Lab, 364 days left",
+      "fix": null
+    },
+    {
+      "name": "HSTS",
+      "max": 15,
+      "score": 15,
+      "status": "pass",
+      "detail": "max-age=31536000",
+      "fix": null
+    },
+    {
+      "name": "Content-Security-Policy",
+      "max": 20,
+      "score": 20,
+      "status": "pass",
+      "detail": "policy present, no unsafe sources",
+      "fix": null
+    },
+    {
+      "name": "Clickjacking protection",
+      "max": 10,
+      "score": 10,
+      "status": "pass",
+      "detail": "X-Frame-Options or frame-ancestors set",
+      "fix": null
+    },
+    {
+      "name": "Cookie flags",
+      "max": 10,
+      "score": 10.0,
+      "status": "pass",
+      "detail": "all cookies have Secure, HttpOnly, SameSite",
+      "fix": null
+    },
+    {
+      "name": "Other headers",
+      "max": 5,
+      "score": 5,
+      "status": "pass",
+      "detail": "all present",
+      "fix": null
+    }
+  ]
+}

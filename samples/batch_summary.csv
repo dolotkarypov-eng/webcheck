@@ -1,0 +1,5 @@
+﻿target,grade,score,note
+https://localhost:8441/,F,40.0,
+https://localhost:8442/,C,75.7,
+https://localhost:8443/,A,100.0,
+https://localhost:8445/,C,95.0,grade capped at C: weak cipher suites accepted

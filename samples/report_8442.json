@@ -1,0 +1,65 @@
+{
+  "target": "https://localhost:8442/",
+  "time": "2026-12-18T08:37:23.600609+00:00",
+  "score": 75.7,
+  "grade": "C",
+  "cap_note": null,
+  "findings": [
+    {
+      "name": "TLS protocol versions",
+      "max": 20,
+      "score": 20,
+      "status": "pass",
+      "detail": "TLS 1.3 supported, no legacy versions",
+      "fix": null
+    },
+    {
+      "name": "Certificate",
+      "max": 20,
+      "score": 20,
+      "status": "pass",
+      "detail": "trusted, issued by WebCheck Lab, 364 days left",
+      "fix": null
+    },
+    {
+      "name": "HSTS",
+      "max": 15,
+      "score": 7,
+      "status": "partial",
+      "detail": "max-age=3600 is below 15552000 (180 days)",
+      "fix": "Add: Strict-Transport-Security: max-age=31536000; includeSubDomains"
+    },
+    {
+      "name": "Content-Security-Policy",
+      "max": 20,
+      "score": 10,
+      "status": "partial",
+      "detail": "contains 'unsafe-inline'",
+      "fix": "Add a strict CSP, e.g. default-src 'self'; and avoid 'unsafe-inline'."
+    },
+    {
+      "name": "Clickjacking protection",
+      "max": 10,
+      "score": 10,
+      "status": "pass",
+      "detail": "X-Frame-Options or frame-ancestors set",
+      "fix": null
+    },
+    {
+      "name": "Cookie flags",
+      "max": 10,
+      "score": 6.7,
+      "status": "partial",
+      "detail": "weak cookies: sid",
+      "fix": "Set cookies with Secure; HttpOnly; SameSite=Lax (or Strict)."
+    },
+    {
+      "name": "Other headers",
+      "max": 5,
+      "score": 2,
+      "status": "partial",
+      "detail": "missing: referrer-policy, permissions-policy",
+      "fix": "Add X-Content-Type-Options: nosniff, Referrer-Policy and Permissions-Policy."
+    }
+  ]
+}

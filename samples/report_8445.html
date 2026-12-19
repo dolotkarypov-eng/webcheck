@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>WebCheck report</title>
+<style>body{font-family:sans-serif;margin:2rem;max-width:1000px}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:6px;text-align:left}
+.g{font-size:3rem;font-weight:bold}</style></head><body>
+<h1>WebCheck report</h1><p>Target: <b>https://localhost:8445/</b></p>
+<p class="g">C <small>(95.0/100)</small></p>
+<p>grade capped at C: weak cipher suites accepted</p>
+<p>TLS negotiated: TLSv1.3 / TLS_AES_256_GCM_SHA384<br>
+Accepted versions: TLSv1.0: no, TLSv1.1: no, TLSv1.2: yes, TLSv1.3: yes<br>
+Certificate: issuer WebCheck Lab, expires 2027-12-18</p>
+<table><tr><th>Check</th><th>Status</th><th>Points</th><th>Detail</th><th>Fix</th></tr><tr><td>TLS protocol versions</td><td style='color:#9a6700'>partial</td><td>15/20</td><td>TLS 1.3 supported, no legacy versions; weak cipher suites accepted: AECDH-AES128-SHA, AECDH-AES256-SHA, AECDH-NULL-SHA ... (7 total)</td><td>Disable TLS 1.0/1.1, enable TLS 1.2/1.3 and remove NULL, anonymous, export, RC4 and 3DES cipher suites (see Mozilla Server Side TLS).</td></tr><tr><td>Certificate</td><td style='color:#1a7f37'>pass</td><td>20/20</td><td>trusted, issued by WebCheck Lab, 364 days left</td><td></td></tr><tr><td>HSTS</td><td style='color:#1a7f37'>pass</td><td>15/15</td><td>max-age=31536000</td><td></td></tr><tr><td>Content-Security-Policy</td><td style='color:#1a7f37'>pass</td><td>20/20</td><td>policy present, no unsafe sources</td><td></td></tr><tr><td>Clickjacking protection</td><td style='color:#1a7f37'>pass</td><td>10/10</td><td>X-Frame-Options or frame-ancestors set</td><td></td></tr><tr><td>Cookie flags</td><td style='color:#1a7f37'>pass</td><td>10.0/10</td><td>all cookies have Secure, HttpOnly, SameSite</td><td></td></tr><tr><td>Other headers</td><td style='color:#1a7f37'>pass</td><td>5/5</td><td>all present</td><td></td></tr></table>
+</body></html>

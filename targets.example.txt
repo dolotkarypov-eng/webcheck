@@ -1,0 +1,5 @@
+# One URL per line (lab targets only). Lines starting with # are ignored.
+https://localhost:8441/
+https://localhost:8442/
+https://localhost:8443/
+https://localhost:8445/

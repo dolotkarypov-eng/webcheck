@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>WebCheck report</title>
+<style>body{font-family:sans-serif;margin:2rem;max-width:1000px}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:6px;text-align:left}
+.g{font-size:3rem;font-weight:bold}</style></head><body>
+<h1>WebCheck report</h1><p>Target: <b>https://localhost:8444/</b></p>
+<p class="g">F <small>(80.0/100)</small></p>
+<p>grade capped at F: certificate expired</p>
+<p>TLS negotiated: TLSv1.3 / TLS_AES_256_GCM_SHA384<br>
+Accepted versions: TLSv1.0: no, TLSv1.1: no, TLSv1.2: no, TLSv1.3: yes<br>
+Certificate: issuer WebCheck Lab, expires 2026-12-13</p>
+<table><tr><th>Check</th><th>Status</th><th>Points</th><th>Detail</th><th>Fix</th></tr><tr><td>TLS protocol versions</td><td style='color:#1a7f37'>pass</td><td>20/20</td><td>TLS 1.3 supported, no legacy versions</td><td></td></tr><tr><td>Certificate</td><td style='color:#cf222e'>fail</td><td>0/20</td><td>certificate expired 5 days ago</td><td>Use a certificate from a trusted CA and renew it before expiry (e.g. automated ACME).</td></tr><tr><td>HSTS</td><td style='color:#1a7f37'>pass</td><td>15/15</td><td>max-age=31536000</td><td></td></tr><tr><td>Content-Security-Policy</td><td style='color:#1a7f37'>pass</td><td>20/20</td><td>policy present, no unsafe sources</td><td></td></tr><tr><td>Clickjacking protection</td><td style='color:#1a7f37'>pass</td><td>10/10</td><td>X-Frame-Options or frame-ancestors set</td><td></td></tr><tr><td>Cookie flags</td><td style='color:#1a7f37'>pass</td><td>10.0/10</td><td>all cookies have Secure, HttpOnly, SameSite</td><td></td></tr><tr><td>Other headers</td><td style='color:#1a7f37'>pass</td><td>5/5</td><td>all present</td><td></td></tr></table>
+</body></html>

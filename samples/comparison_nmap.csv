@@ -1,0 +1,4 @@
+﻿target,webcheck_versions,nmap_versions,versions_agree,webcheck_tls12_ciphers,nmap_tls12_ciphers,webcheck_weak_ciphers,nmap_least_strength,weak_verdict_agree,webcheck_grade
+https://localhost:8441/,"TLSv1.2,TLSv1.3","TLSv1.2,TLSv1.3",yes,3,3,0,A,yes,F
+https://localhost:8443/,TLSv1.3,TLSv1.3,yes,0,0,0,A,yes,A
+https://localhost:8445/,"TLSv1.2,TLSv1.3","TLSv1.2,TLSv1.3",yes,35,35,7,F,yes,C
